@@ -1,49 +1,49 @@
-## * Bottle
+## Bottle
 
 Öll síðann notar bottle frameworkið. Allar síður sem þú sérð eru tpl skrár sem eru sóttar með bottle. (fyrir utan js leikinn) Bottle.py er í main file-structureinu á github og þú getur fundið alla bottle notkunina í skjalinu [app.py](https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/app.py)
 
-## * Json
+## Json
 
 Placeholder
 
-## * Gagnasafnanotkun
+## Gagnasafnanotkun
 
 Síðann okkar er byggð í kringum mikla gagnasafnsnotkun.
 Öll notendanöfn eru geymd í gagnasafni og password eru encryptuð og geymd þar líka.
 Þegar þú ýtir á submit takkann sendir þú allar upplýsingar frá leiknum inní gagnasafn og svo sækir leaderboards síðann og user síðann allar upplýsingar til að geta sýnt skemmtilegar tölur um allt sem þú hefur gert.
 [Hér](https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/gogn.sql) er main sql skjalið.
 
-## * Templates
+## Templates
 
 Allt HTML sem þú finnur á síðunni er frá Template skjölum.
 [Hér]([https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/views/leaderbox.tpl]() er dæmi um tpl skjalið sem sýnir öll submittuð scores. Öll tpl skjöl má finna inn í directoryinu "views"
 
-## * CSS
+## CSS
 
 við búum til allt CSSið með SCSS og compilum það í CSS með prepros. CSS er á öllum templates.
 [Hér](https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/static/style.css) er CSS skjalið frá main síðunni okkar. Það er ekki formattað mjög lesanlega þar sem þetta var gert í SCSS. lesanlega útgáfan má finna [Hér](https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/static/style.scss) með því að opna SCSS útgáfuna.
 Öll css og scss skjöl má finna í directoryinu "static"
 
-* Heroku
+## Heroku
 
 Síðann okkar er hostuð með Heroku.
 Linkurinn á síðunna okkar er: [https://lokaverkefni.herokuapp.com](https://lokaverkefni.herokuapp.com/)
 Linkurinn á Heroku verkefnis-síðunna er: [https://dashboard.heroku.com/apps/lokaverkefni](https://dashboard.heroku.com/apps/lokaverkefni)
 
-## * Cookies
+## Cookies
 
 Placeholder
 
-## * Routing
+## Routing
 
 Placeholder
 
-## * Dynamic Routing
+## Dynamic Routing
 
 Placeholder
 
-## * Post requests
+## Post requests
 
 Placeholder
 
-## * Get requests
+## Get requests
