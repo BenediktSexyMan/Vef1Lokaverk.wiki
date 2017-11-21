@@ -16,7 +16,7 @@ Síðann okkar er byggð í kringum mikla gagnasafnsnotkun.
 ## Templates
 
 Allt HTML sem þú finnur á síðunni er frá Template skjölum.
-[Hér]([https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/views/leaderbox.tpl]() er dæmi um tpl skjalið sem sýnir öll submittuð scores. Öll tpl skjöl má finna inn í directoryinu "views"
+[Hér]([https://github.com/BenediktSexyMan/Vef1Lokaverk/blob/master/views/leaderbox.tpl) er dæmi um tpl skjalið sem sýnir öll submittuð scores. Öll tpl skjöl má finna inn í directoryinu "views"
 
 ## CSS
 
