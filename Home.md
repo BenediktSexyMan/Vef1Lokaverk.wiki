@@ -1,8 +1,7 @@
 # **Velkominn á wiki síðunna um lokaverkefnið!**
 
-## [Verkefnið sjálft](lokaverkefni.herokuapp.com)
+## [lokaverkefni.herokuapp.com](Verkefnið sjálft)
 
 ## Höfundar:
 ### Davíð Bjarki
 ### Benedikt Aron
-
