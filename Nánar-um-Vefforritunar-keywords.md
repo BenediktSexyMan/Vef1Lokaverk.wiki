@@ -47,3 +47,9 @@ Placeholder
 Placeholder
 
 ## Get requests
+
+Placeholder
+
+## XSS protection
+
+Placeholder
