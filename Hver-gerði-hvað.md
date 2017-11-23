@@ -9,6 +9,7 @@
 * cookies
 * design
 * post og get requests
+* redirecting
 
 ## Benedikt
 * XSS protection
@@ -22,3 +23,4 @@
 * cookies
 * routing
 * post og get requests
+* redirecting
