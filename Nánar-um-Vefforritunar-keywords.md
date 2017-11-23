@@ -32,7 +32,7 @@ Linkurinn á Heroku verkefnis-síðunna er: [https://dashboard.heroku.com/apps/l
 
 ## Cookies
 
-Placeholder
+Síðan er með login kerfi og við notum cookies til að muna hvort þú sért logged in eða ekki.
 
 ## Routing
 
@@ -40,7 +40,7 @@ Placeholder
 
 ## Dynamic Routing
 
-Placeholder
+Það er hægt að skrifa /u/username til að fá upp userpage hjá hvaða user sem er. Ef userið er ekki til færðu 404 page í staðinn.
 
 ## Post requests
 
