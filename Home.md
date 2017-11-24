@@ -1,6 +1,6 @@
 # **Velkominn á wiki síðunna um lokaverkefnið!**
 
-## [Verkefnið sjálft](http//:lokaverkefni.herokuapp.com)
+## [Verkefnið sjálft](https://lokaverkefni.herokuapp.com/)
 
 ## Höfundar:
 ### Davíð Bjarki
