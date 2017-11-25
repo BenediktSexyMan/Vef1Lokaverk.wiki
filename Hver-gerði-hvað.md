@@ -10,6 +10,7 @@
 * design
 * post og get requests
 * redirecting
+* forms
 
 ## Benedikt
 * XSS protection
