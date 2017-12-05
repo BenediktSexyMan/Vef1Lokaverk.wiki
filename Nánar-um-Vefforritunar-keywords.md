@@ -4,7 +4,7 @@
 
 ## Json
 
-Placeholder
+er notað til að sækja leaderboards og update-a þau hraðar
 
 ## Gagnasafnanotkun
 
@@ -36,7 +36,7 @@ Síðan er með login kerfi og við notum cookies til að muna hvort þú sért 
 
 ## Routing
 
-Placeholder
+Mikið af routing allstaðar, notum líka iframes til að loada nokkrum síðum í einu
 
 ## Dynamic Routing
 
@@ -44,12 +44,12 @@ Placeholder
 
 ## Post requests
 
-Placeholder
+notum forms og javascript leik til að byðja um user input
 
 ## Get requests
 
-Placeholder
+Mjög, mjög mikið
 
 ## XSS protection
 
-Placeholder
+Allt user text input er með protection, það leyfir ekki að nota til dæmis > og <
