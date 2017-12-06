@@ -1,7 +1,7 @@
-class whatWeDo(inheritence):
+    class whatWeDo(inheritence):
 
-    def aShitTonOfLambda():
+        def aShitTonOfLambda():
 
-        lambda x: pass
+            lambda x: pass
 
-aShiTonOfLambda = lambda x: x + 1
+    aShiTonOfLambda = lambda x: x + 1
